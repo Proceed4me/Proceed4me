@@ -1,49 +1,61 @@
-# `JUST KEEPING PROCEED!!!`
+"PROCEED4ME"
 
-**Cybersecurity Enthusiast · Pentesting · Offensive Security**
+<p align="center">
+  <samp>OFFENSIVE SECURITY · PENETRATION TESTING · DEVELOPMENT</samp>
+</p><p align="center">
+  <img src="https://img.shields.io/badge/STATUS-EXPLORING-222222?style=flat-square&labelColor=000000" />
+  <img src="https://img.shields.io/badge/FOCUS-OFFENSIVE_SECURITY-222222?style=flat-square&labelColor=000000" />
+  <img src="https://img.shields.io/badge/MODE-LEARNING-222222?style=flat-square&labelColor=000000" />
+</p>---
 
-<br>
+"01 / IDENTITY"
 
-![Focus](https://img.shields.io/badge/FOCUS-PENETRATION%20TESTING-202020?style=flat-square&logo=kalilinux&logoColor=white)
-![Field](https://img.shields.io/badge/FIELD-OFFENSIVE%20SECURITY-202020?style=flat-square&logo=hackthebox&logoColor=white)
+┌──(proceed4me㉿github)-[~]
+└─$ whoami
 
-</div>
+Cybersecurity enthusiast.
+Interested in offensive security,
+penetration testing and vulnerability research.
 
----
+Building tools, experimenting with code,
+and exploring things beyond the ordinary.
 
-## 01 / About 
+"02 / AREAS OF INTEREST"
 
-```bash
-$: whoami
-Proceed4me
+DOMAIN| DESCRIPTION
+Offensive Security| Exploring offensive security concepts
+Penetration Testing| Learning practical security assessment
+Vulnerability Research| Understanding software weaknesses
+Security Development| Building tools and experiments
+Creative Development| Developing unusual projects and ideas
 
-$: cat aboutme.txt
-Cybersecurity enthusiast focused on offensive security
-penetration testing, and exploring vulnerabilities
-
-Sometimes I build useful tools
-Sometimes I create random stuff just 4 fun LOL
-```
-
-## 02 / Interests
-
-- Offensive Security
-- Penetration Testing
-- Vulnerability Research
-- Security Tools Development
-- Random Projects & Experiments
-
-## 03 / Languages & Technologies
+"03 / TECHNOLOGIES"
 
 <p>
-  <img src="https://img.shields.io/badge/BASH-202020?style=flat-square&logo=gnubash&logoColor=white" alt="Bash">
-  <img src="https://img.shields.io/badge/HTML5-202020?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
-  <img src="https://img.shields.io/badge/CSS3-202020?style=flat-square&logo=css3&logoColor=white" alt="CSS3">
-  <img src="https://img.shields.io/badge/JAVASCRIPT-202020?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript">
+  <img src="https://img.shields.io/badge/BASH-181818?style=flat-square&logo=gnubash&logoColor=white" />
+  <img src="https://img.shields.io/badge/HTML5-181818?style=flat-square&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-181818?style=flat-square&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/JAVASCRIPT-181818?style=flat-square&logo=javascript&logoColor=white" />
+  <img src="https://img.shields.io/badge/LINUX-181818?style=flat-square&logo=linux&logoColor=white" />
+  <img src="https://img.shields.io/badge/GIT-181818?style=flat-square&logo=git&logoColor=white" />
+</p>"04 / PROJECTS"
+
+[+] Security tools
+[+] Experimental software
+[+] Browser-based applications
+[+] Personal development projects
+[+] Random ideas brought to life
+
+"05 / CONNECT"
+
+<p>
+  <a href="https://t.me/Proceed4me">
+    <img src="https://img.shields.io/badge/TELEGRAM-181818?style=flat-square&logo=telegram&logoColor=white" />
+  </a>
+</p>---
+
+<p align="center">
+  <samp>NO NOISE. JUST CODE, RESEARCH AND EXPERIMENTS.</samp>
+</p><p align="center">
+  <sub>PROCEED4ME © 2026</sub>
 </p>
-
-## 04 / Contact
-
-[![Telegram](https://img.shields.io/badge/Telegram-@Proceed4me-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/Proceed4me)
-
----
