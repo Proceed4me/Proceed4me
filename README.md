@@ -13,7 +13,7 @@
 
 ---
 
-## 👨‍💻 About Me
+## About Me :
 
 ```bash
 >$: whoami
@@ -24,18 +24,18 @@ Cybersecurity enthusiast focused on offensive security,
 penetration testing and exploring vulnerabilities.
 
 Sometimes I build useful tools.
-Sometimes I create random stuff just for fun LOL
+Sometimes I create random stuff just 4 fun LOL
 ```
 
-## 🎯 Interests
+## Interests :
 
-- 🔴 Offensive Security
-- 🛡️ Penetration Testing
-- 🔍 Vulnerability Research
-- 💻 Security Tools Development
-- 🎮 Random projects & experiments
+- `Offensive Security`
+- `Penetration Testing`
+- `Vulnerability Research`
+- `Security Tools Development`
+- `Random projects & experiments`
 
-## 🧰 Favorite Languages
+## Favorite Languages :
 
 <p>
   <img src="https://img.shields.io/badge/Bash-121011?style=for-the-badge&logo=gnubash&logoColor=white">
@@ -44,10 +44,11 @@ Sometimes I create random stuff just for fun LOL
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
 </p>
 
-### `SYSTEM STATUS: ONLINE`
+### Contact me :
 
-<img src="https://img.shields.io/badge/ACCESS-GRANTED-00ff00?style=flat-square">
-<img src="https://img.shields.io/badge/MODE-EXPERIMENTAL-00ff00?style=flat-square">
-<img src="https://img.shields.io/badge/STATUS-LEARNING-00ff00?style=flat-square">
+<p align="left">
+  <a href="https://t.me/Proceed4me">
+    <img src="https://img.shields.io/badge/Telegram-@Proceed4me-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram">
+  </a>
+</p>
 
-</div>
