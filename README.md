@@ -2,7 +2,7 @@ from pathlib import Path
 
 content = """<div align="center">
 
-# `JUST KEEPING PROCEED`
+# `JUST KEEPING PROCEED!!!`
 
 **Cybersecurity Enthusiast · Pentesting · Offensive Security**
 
@@ -15,18 +15,18 @@ content = """<div align="center">
 
 ---
 
-## 01 / About
+## 01 / About 
 
 ```bash
-$ whoami
+$: whoami
 Proceed4me
 
-$ cat aboutme.txt
-Cybersecurity enthusiast focused on offensive security,
-penetration testing, and exploring vulnerabilities.
+$: cat aboutme.txt
+Cybersecurity enthusiast focused on offensive security
+penetration testing, and exploring vulnerabilities
 
-Sometimes I build useful tools.
-Sometimes I create random stuff just for fun.
+Sometimes I build useful tools
+Sometimes I create random stuff just 4 fun LOL
 ```
 
 ## 02 / Interests
