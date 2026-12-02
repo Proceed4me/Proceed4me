@@ -1,8 +1,4 @@
-from pathlib import Path
-
-content = """<div align="center">
-
-# `JUST KEEPING PROCEED!!!`
+### `JUST KEEPING PROCEED!!!`
 
 **Cybersecurity Enthusiast · Pentesting · Offensive Security**
 
@@ -51,12 +47,3 @@ Sometimes I create random stuff just 4 fun LOL
 [![Telegram](https://img.shields.io/badge/Telegram-@Proceed4me-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/Proceed4me)
 
 ---
-
-<div align="center">
-  <sub>Learning, building, and experimenting — one project at a time.</sub>
-</div>
-"""
-
-out = Path("/mnt/data/README_refined.md")
-out.write_text(content, encoding="utf-8")
-print(f"Created: {out}")
