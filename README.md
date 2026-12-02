@@ -48,7 +48,7 @@ Sometimes I create random stuff just 4 fun LOL
 
 <p align="left">
   <a href="https://t.me/Proceed4me">
-    <img src="https://img.shields.io/badge/Telegram-@Proceed4me-26A5E4?style=for-the-badge&logo=telegram&logoColor=blue" alt="Telegram">
+    <img src="https://img.shields.io/badge/Telegram-@Proceed4me-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram">
   </a>
 </p>
 
