@@ -2,7 +2,7 @@
 
 # `Proceed4me`
 
-### ⚡ Cybersecurity Enthusiast | Pentesting | Offensive Security
+###  Cybersecurity Enthusiast | Pentesting | Offensive Security
 
 <p>
   <img src="https://img.shields.io/badge/Focus-Penetration%20Testing-red?style=for-the-badge&logo=kalilinux&logoColor=white">
@@ -16,18 +16,15 @@
 ## 👨‍💻 About Me
 
 ```bash
-$ whoami
+>$: whoami
 Proceed4me
 
-$ cat about.txt
+>$: cat aboutme.txt
 Cybersecurity enthusiast focused on offensive security,
 penetration testing and exploring vulnerabilities.
 
 Sometimes I build useful tools.
-Sometimes I create random stuff just for fun.
-
-Don't be surprised by my repositories.
-Not everything here has a serious purpose. :)
+Sometimes I create random stuff just for fun LOL
 ```
 
 ## 🎯 Interests
@@ -46,14 +43,6 @@ Not everything here has a serious purpose. :)
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white">
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
 </p>
-
-## ⚙️ Philosophy
-
-> Explore. Experiment. Break things in authorized environments. Learn. Repeat.
-
----
-
-<div align="center">
 
 ### `SYSTEM STATUS: ONLINE`
 
